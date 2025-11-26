@@ -780,6 +780,7 @@
     <module>common</module>
     <module>buffer</module>
     <module>codec-base</module>
+    <module>codec-device-console</module>
     <module>codec-compression</module>
     <module>codec-protobuf</module>
     <module>codec-marshalling</module>
